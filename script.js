@@ -1,6 +1,6 @@
 const arrays = {
     pronoun: ["He", "She", "They", "It", "I", "You", "We"],
-    modal: ["can", "should", "will", "must", "might", "ought to", "can't", "couldn't", "won't", "wouldn't", "shouldn't", "mustn't", "might not", "ought not to"],
+    modal: ["shall","can", "should", "will", "must", "might", "ought to", "can't", "couldn't", "won't", "wouldn't", "shouldn't", "mustn't", "might not", "ought not to"],
     phrase: ["go to the park.", "read a book.", "play a game.", "write a letter.", "go to the park.",
     "read a book.",
     "write a letter.",
